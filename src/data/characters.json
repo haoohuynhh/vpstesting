@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Joker",
+    "arcana": "The Fool",
+    "persona": "Arsene",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/3/3c/P5R_Joker_render.png"
+  },
+  {
+    "name": "Ryuji Sakamoto",
+    "arcana": "The Chariot",
+    "persona": "Captain Kidd",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/8/82/P5R_Ryuji_Sakamoto_render.png"
+  },
+  {
+    "name": "Ann Takamaki",
+    "arcana": "The Lovers",
+    "persona": "Carmen",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/8/8d/P5R_Ann_Takamaki_render.png"
+  },
+  {
+    "name": "Morgana",
+    "arcana": "The Magician",
+    "persona": "Zorro",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/6/68/P5R_Morgana_render.png"
+  },
+  {
+    "name": "Yusuke Kitagawa",
+    "arcana": "The Emperor",
+    "persona": "Goemon",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/c/c3/P5R_Yusuke_Kitagawa_render.png"
+  },
+  {
+    "name": "Makoto Niijima",
+    "arcana": "The Priestess",
+    "persona": "Johanna",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/e/e9/P5R_Makoto_Niijima_render.png"
+  },
+  {
+    "name": "Futaba Sakura",
+    "arcana": "The Hermit",
+    "persona": "Necronomicon",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/9/95/P5R_Futaba_Sakura_render.png"
+  },
+  {
+    "name": "Haru Okumura",
+    "arcana": "The Empress",
+    "persona": "Milady",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/5/55/P5R_Haru_Okumura_render.png"
+  },
+  {
+    "name": "Goro Akechi",
+    "arcana": "Justice",
+    "persona": "Robin Hood",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/5/51/P5R_Goro_Akechi_render.png"
+  },
+  {
+    "name": "Kasumi Yoshizawa",
+    "arcana": "Faith",
+    "persona": "Cendrillon",
+    "image": "https://static.wikia.nocookie.net/megamitensei/images/c/c9/P5R_Kasumi_Yoshizawa_render.png"
+  }
+]
